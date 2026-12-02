@@ -51,6 +51,11 @@
 
 ---
 
+[![Akhil Jayenadran on CertDirectory](https://certdirectory.io/badge/akhil-jayenadran.svg?style=card&theme=dark)](https://certdirectory.io/profile/akhil-jayenadran?utm_source=github&utm_medium=readme)
+
+
+
+---
 ### 📫 Connect with Me
 
 <p align="left">
